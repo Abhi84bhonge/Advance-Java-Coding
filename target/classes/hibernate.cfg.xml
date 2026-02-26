@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- MySQL Connection Settings -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+    jdbc:mysql://localhost:3306/spring_onetomany?createDatabaseIfNotExist=true
+</property>
+
+
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">abhijeet@123</property>
+
+        <!-- Hibernate Dialect for MySQL 8 -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+
+        <!-- Hibernate Behavior -->
+        <property name="hibernate.hbm2ddl.auto">create</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Mapping -->
+        <mapping class="com.Onetoone.Person"/>
+        <mapping class="com.Onetoone.Voterdetails"/>
+<mapping class="com.Onetoone.Address"/>
+
+    </session-factory>
+</hibernate-configuration>
